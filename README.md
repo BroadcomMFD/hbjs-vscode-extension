@@ -75,7 +75,7 @@ We encourage you to share ideas to help improve the HB.js for VS Code Extension.
 3. A Default User ID, which is a user ID that is already defined in CICS on the host. When you connect to the host, you are prompted to enter the password for this user ID.
 4. Select **Add Host**.
 
-![Add New Host Connection](https://broadcommfd.github.io/hbjs-vscode-extension/GIFs/AddHost251208.gif)
+![Add New Host Connection](https://lowellvest-brcm.github.io/hbjs-vscode-extension/blob/GifUpdates/GIFs/AddHost260819.gif)
 
 </details>
 
